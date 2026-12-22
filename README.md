@@ -107,7 +107,7 @@ Lyrics are copyrighted, so the processed data lives in a **private** Hugging Fac
 ### 1. Install
 
 ```bash
-git clone https://github.com/somustafa/TalkTrack.git
+git clone https://github.com/Gularslyzade/TalkTrack.git
 cd TalkTrack
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
